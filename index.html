@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calc Web — Calculatrice Scientifique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="shell">
+        <section class="calc glass">
+            <header class="calc-head">
+                <div class="title">Calc<span>Web</span></div>
+                <div class="toggles">
+                    <button type="button" id="modeToggle" class="chip" title="Changer degrés/radians">DEG</button>
+                    <button type="button" id="kbdToggle" class="chip active" title="Activer/désactiver le clavier">Clavier: ON</button>
+                </div>
+            </header>
+
+            <div class="screen" aria-live="polite">
+                <div id="expr" class="expr">0</div>
+                <div id="result" class="result">0</div>
+            </div>
+
+            <div class="keys" id="keys">
+                <button data-val="sin(" class="key fn">sin</button>
+                <button data-val="cos(" class="key fn">cos</button>
+                <button data-val="tan(" class="key fn">tan</button>
+                <button data-action="clear" class="key danger">AC</button>
+                <button data-action="back" class="key fn">⌫</button>
+
+                <button data-val="sqrt(" class="key fn">√</button>
+                <button data-val="log(" class="key fn">log</button>
+                <button data-val="ln(" class="key fn">ln</button>
+                <button data-val="(" class="key fn">(</button>
+                <button data-val=")" class="key fn">)</button>
+
+                <button data-val="^" class="key fn">xʸ</button>
+                <button data-val="7" class="key">7</button>
+                <button data-val="8" class="key">8</button>
+                <button data-val="9" class="key">9</button>
+                <button data-val="/" class="key op">÷</button>
+
+                <button data-val="π" class="key fn">π</button>
+                <button data-val="4" class="key">4</button>
+                <button data-val="5" class="key">5</button>
+                <button data-val="6" class="key">6</button>
+                <button data-val="*" class="key op">×</button>
+
+                <button data-val="e" class="key fn">e</button>
+                <button data-val="1" class="key">1</button>
+                <button data-val="2" class="key">2</button>
+                <button data-val="3" class="key">3</button>
+                <button data-val="-" class="key op">−</button>
+
+                <button data-val="%" class="key fn">%</button>
+                <button data-val="0" class="key">0</button>
+                <button data-val="." class="key">.</button>
+                <button data-action="eval" class="key eq">=</button>
+                <button data-val="+" class="key op">+</button>
+            </div>
+        </section>
+
+        <aside class="history glass">
+            <div class="hist-head">
+                <h2>Historique local</h2>
+                <button type="button" id="clearHist" class="chip">Vider</button>
+            </div>
+            <ul id="histList" class="hist-list"></ul>
+            <p class="credit">Par <a href="https://github.com/dhiahannachi-cmd" target="_blank" rel="noopener noreferrer">Dhia Hannachi</a></p>
+        </aside>
+    </main>
+
+    <script src="js/calc.js"></script>
+</body>
+</html>
